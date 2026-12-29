@@ -30,6 +30,7 @@ finished.
 - a real customer's data, e-mail address or phone number in the page or in a screenshot;
 - a claim on the page (price, availability, integration) the product cannot back today;
 - a merge to `main` without the owner's approval.
+
 ## The eight working rules (owner, 2026-12-29)
 
 1. Triple check only for new scope or high risk; a correction inside an approved scope goes straight in, with its test.
@@ -40,3 +41,4 @@ finished.
 5. Every slice has a named reviewer; a small slice gets an answer within 30 minutes; the author never approves their own.
 6. A defect that escapes: revert first, then block new slices in that repo until the cause is fixed and a test proves it.
 7. Every screen change carries an integration test against the real contract, not a mock of it.
+8. Measure per slice: time spent, first-pass approval, escaped defects. A pace claim without them is a guess.
